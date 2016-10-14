@@ -30,7 +30,7 @@
 
 	app.php				核心调度类
 	routes.php			路由
-	web/				web业务入口类
+	controllers/				web业务入口类
 	middlewares/		中间件
 	modules/			业务模块类(公共模块)
 	views/				展示层
